@@ -30,10 +30,10 @@ Check these first:
 
 ## 💬 Contact
 - GitHub: https://github.com/Carlo-KunN
-- Website: [Add your website link here]
-- Email: [Add your email here]
-- Twitter: [Add Twitter handle here]
-- LinkedIn: [Add LinkedIn URL here]
+- Website: carlonerozaofficial.com
+- Email: carlonerozaofficial@gmail.com
+- Twitter: @CarloKunNeroza
+- LinkedIn: https://www.linkedin.com/in/carloneroza
 
 (Reply with any contact links you want me to add and I’ll update the file.)
 
