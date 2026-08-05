@@ -1,3 +1,5 @@
+![banner](assets/banner-qurova.svg)
+
 # Hi 👋 I'm Carlo-KunN
 
 Software developer building web & mobile apps, automation tooling, and local-first experiences. I enjoy working with Flutter, web tech (HTML/JS), automation workflows (n8n), and integrating AI agents.
@@ -30,7 +32,7 @@ Check these first:
 
 ## 💬 Contact
 - GitHub: https://github.com/Carlo-KunN
-- Website: carlonerozaofficial.com
+- Website: https://carlonerozaofficial.com
 - Email: carlonerozaofficial@gmail.com
 - Twitter: @CarloKunNeroza
 - LinkedIn: https://www.linkedin.com/in/carloneroza
