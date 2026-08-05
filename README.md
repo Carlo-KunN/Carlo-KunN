@@ -35,8 +35,6 @@ Check these first:
 - Twitter: @CarloKunNeroza
 - LinkedIn: https://www.linkedin.com/in/carloneroza
 
-(Reply with any contact links you want me to add and I’ll update the file.)
-
 ## 🧾 Badges & stats
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Carlo-KunN&layout=compact)
 ![Stats](https://github-readme-stats.vercel.app/api?username=Carlo-KunN&show_icons=true&count_private=true)
